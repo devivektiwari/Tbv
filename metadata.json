@@ -1,0 +1,6 @@
+{
+  "name": "PhotoForge Photo Editor",
+  "description": "Full-featured photo editor with advanced color filters, precision crop & rotate, doodle brush, text overlay, and smart image size reduction compressor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,58 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Camera body / frame -->
+    <path
+        android:pathData="M30,36 C30,32.7 32.7,30 36,30 L45,30 L48,26 C49,24.7 50.5,24 52,24 L56,24 C57.5,24 59,24.7 60,26 L63,30 L72,30 C75.3,30 78,32.7 78,36 L78,70 C78,73.3 75.3,76 72,76 L36,76 C32.7,76 30,73.3 30,70 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#6366F1"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="30"
+                android:startY="30"
+                android:endX="78"
+                android:endY="76"
+                android:type="linear">
+                <item android:color="#2563EB" android:offset="0.0" />
+                <item android:color="#7C3AED" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Aperture Lens Outer Ring -->
+    <path
+        android:pathData="M54,54m-16,0a16,16 0,1,1 32,0a16,16 0,1,1 -32,0"
+        android:fillColor="#0F172A"
+        android:strokeWidth="2.5"
+        android:strokeColor="#38BDF8" />
+    <!-- Aperture Lens Inner Core -->
+    <path
+        android:pathData="M54,54m-8,0a8,8 0,1,1 16,0a8,8 0,1,1 -16,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="46"
+                android:startY="46"
+                android:endX="62"
+                android:endY="62"
+                android:type="linear">
+                <item android:color="#EC4899" android:offset="0.0" />
+                <item android:color="#8B5CF6" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Magic Sparkle -->
+    <path
+        android:pathData="M76,26 L77.5,30 L81.5,31.5 L77.5,33 L76,37 L74.5,33 L70.5,31.5 L74.5,30 Z"
+        android:fillColor="#FBBF24" />
+    <!-- Small compression arrows badge -->
+    <path
+        android:pathData="M37,42 L41,38 M41,38 L41,41 M41,38 L38,38"
+        android:strokeWidth="1.8"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
